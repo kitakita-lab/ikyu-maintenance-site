@@ -1,0 +1,99 @@
+.section {
+  background: var(--color-surface);
+}
+
+.grid {
+  display: grid;
+  gap: 20px;
+}
+
+@media (min-width: 640px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.card {
+  border-radius: var(--radius-md);
+  padding: 28px 24px;
+  border: 1px solid var(--color-border);
+}
+
+.cardFree {
+  background: #f4f9f6;
+  border-color: #d0e6d8;
+}
+
+.cardPaid {
+  background: #faf7f3;
+  border-color: #e8ddd0;
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.badge {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  padding: 3px 10px;
+  border-radius: 100px;
+  font-weight: 500;
+}
+
+.badgeFree {
+  background: #5a8a6a;
+  color: #fff;
+}
+
+.badgePaid {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+.cardTitle {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.listItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--color-text);
+  line-height: 1.6;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin-top: 7px;
+}
+
+.dotFree {
+  background: var(--color-free);
+}
+
+.dotPaid {
+  background: var(--color-paid);
+}
+
+.paidNote {
+  margin-top: 16px;
+  font-size: 12px;
+  color: var(--color-text-muted);
+}

@@ -1,0 +1,37 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(250, 249, 247, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 56px;
+}
+
+.logo {
+  font-size: 20px;
+  letter-spacing: 0.18em;
+  color: var(--color-primary);
+  font-weight: 400;
+}
+
+.cta {
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  padding: 8px 18px;
+  border: 1px solid var(--color-primary);
+  border-radius: 100px;
+  color: var(--color-primary);
+  transition: background 0.2s, color 0.2s;
+}
+
+.cta:hover {
+  background: var(--color-primary);
+  color: #fff;
+}
